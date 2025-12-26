@@ -1,0 +1,15 @@
+review-trend-agent/
+│
+├── data/
+│   └── raw_reviews.csv
+│
+├── output/
+│   └── trend_report.csv
+│
+├── agent/
+│   ├── topic_extractor.py
+│   ├── topic_merger.py
+│
+├── pipeline.py
+├── requirements.txt
+└── README.md
